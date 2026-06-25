@@ -1,0 +1,15 @@
+---
+# Variáveis específicas do ambiente de homologação
+
+# Configurações de debug
+app_debug_mode: false
+
+# Pacotes adicionais para homologação
+additional_packages:
+  - net-tools
+  - htop
+  - wget
+
+# Configurações de monitoramento
+node_exporter_version: "1.6.1"
+monitoring_interval: 30s

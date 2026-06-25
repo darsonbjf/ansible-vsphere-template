@@ -1,0 +1,42 @@
+---
+# Playbook base do template.
+# Substitua as tarefas de exemplo pelas roles e automações reais do projeto.
+
+- name: Validar baseline dos hosts de desenvolvimento
+  hosts: dev
+  become: false
+  gather_facts: false
+  vars_files:
+    - ../group_vars/dev/vars.yml
+  tasks:
+    - name: Exibir contexto do ambiente
+      ansible.builtin.debug:
+        msg: "Template validado para {{ inventory_hostname }} no ambiente dev"
+      tags:
+        - always
+
+- name: Validar baseline dos hosts de homologação
+  hosts: homolog
+  become: false
+  gather_facts: false
+  vars_files:
+    - ../group_vars/homolog/vars.yml
+  tasks:
+    - name: Exibir contexto do ambiente
+      ansible.builtin.debug:
+        msg: "Template validado para {{ inventory_hostname }} no ambiente homolog"
+      tags:
+        - always
+
+- name: Validar baseline dos hosts de produção
+  hosts: prod
+  become: false
+  gather_facts: false
+  vars_files:
+    - ../group_vars/prod/vars.yml
+  tasks:
+    - name: Exibir contexto do ambiente
+      ansible.builtin.debug:
+        msg: "Template validado para {{ inventory_hostname }} no ambiente prod"
+      tags:
+        - always

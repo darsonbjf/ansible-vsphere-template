@@ -1,0 +1,8 @@
+---
+# Dependências externas do projeto.
+# O template público começa sem dependências para validar mesmo sem acesso ao
+# Ansible Galaxy. Em projetos derivados, adicione roles e collections aqui.
+
+roles: []
+
+collections: []

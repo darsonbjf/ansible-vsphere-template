@@ -1,0 +1,10 @@
+---
+# Exemplo de arquivo para variáveis sensíveis.
+# Copie para group_vars/all/vault.yml, preencha os valores reais e criptografe
+# com ansible-vault antes de usar em um projeto derivado.
+
+# Exemplo de criação:
+# ansible-vault encrypt_string 'REPLACE_ME' --name 'ansible_become_password'
+#
+# O comando acima imprime um bloco criptografado. Cole a saída aqui no projeto
+# derivado e nunca versione o arquivo vault.yml com valores reais.

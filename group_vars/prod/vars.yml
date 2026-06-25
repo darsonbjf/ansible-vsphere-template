@@ -1,0 +1,20 @@
+---
+# Variáveis específicas do ambiente de produção
+
+# Configurações de debug
+app_debug_mode: false
+
+# Pacotes adicionais para produção (foco em segurança)
+additional_packages:
+  - auditd
+  - fail2ban
+  - rsyslog
+  - logrotate
+
+# Configurações de monitoramento
+node_exporter_version: "1.6.1"
+monitoring_interval: 60s
+
+# Configurações de segurança adicionais
+enable_firewall: true
+enable_selinux: true

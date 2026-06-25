@@ -1,0 +1,56 @@
+# Ansible
+*.retry
+.ansible/
+
+# Runtime output
+/logs/*
+!/logs/.gitkeep
+*.log
+
+# SSH material
+/ssh/*
+!/ssh/.gitkeep
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# Secret and local configuration files
+.env
+.env.*
+.vault_pass
+.vault_pass.txt
+vault.yml
+*password*
+*secret*
+*token*
+
+# Backups and temporary files
+*.original
+*.tmp
+*.bkp
+*.bak
+*.swp
+*.*~
+
+# Packages and binaries
+*.bin
+*.jar
+*.tar
+*.zip
+*.gzip
+*.tgz
+
+# MkDocs / TechDocs build output
+site/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

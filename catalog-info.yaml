@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ansible-vsphere-template
+  title: Ansible vSphere Template
+  description: Template base para novos projetos Ansible com inventário multiambiente, uso opcional de Ansible Vault e documentação via TechDocs.
+  annotations:
+    github.com/project-slug: darsonbjf/ansible-vsphere-template
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - ansible
+    - template
+    - infrastructure
+    - automation
+    - vsphere
+    - vault
+spec:
+  type: template
+  lifecycle: experimental
+  owner: user:default/darsonbjf

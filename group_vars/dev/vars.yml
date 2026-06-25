@@ -1,0 +1,16 @@
+---
+# Variáveis específicas do ambiente de desenvolvimento
+
+# Configurações de debug
+app_debug_mode: true
+
+# Pacotes adicionais para desenvolvimento
+additional_packages:
+  - git
+  - build-essential
+  - vim
+  - curl
+
+# Configurações de monitoramento (menos rigorosas)
+node_exporter_version: "latest"
+monitoring_interval: 15s
