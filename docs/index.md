@@ -13,6 +13,9 @@ documentação em `docs/` e suporte a publicação no Backstage via TechDocs.
 - Integração com `ansible-galaxy` para roles e collections externas.
 - Inventário com hosts de exemplo usando ranges reservados para documentação.
 - Diretórios preparados para logs e chaves SSH sem versionar segredos.
+- Pipeline de validação com YAML lint, inventory parse, syntax-check,
+  ansible-lint, Trivy, checks públicos e build TechDocs.
+- Evidências reproduzíveis em [Evidencias de Validacao](evidence.md).
 
 ## Como usar este template
 
@@ -24,6 +27,15 @@ documentação em `docs/` e suporte a publicação no Backstage via TechDocs.
 6. Revalide o TechDocs e o `catalog-info.yaml` antes de publicar.
 
 ## Fluxo rápido
+
+```bash
+python3 -m pip install --user -r requirements-dev.txt
+make validate
+make security-check
+make techdocs
+```
+
+Para operar o template:
 
 ```bash
 make install-roles
@@ -49,3 +61,5 @@ verbosidade e modo check:
 - [Roles e Dependências](roles-guide.md): como tratar dependências externas.
 - [Chaves SSH](ssh-key-config.md): configuração de acesso seguro aos hosts.
 - [Runbooks](runbooks-guide.md): papel do diretório `runbooks/` e como evoluí-lo.
+- [Evidencias de Validacao](evidence.md): checks usados para manter o template
+  seguro e publicável.

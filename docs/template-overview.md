@@ -14,6 +14,7 @@ Use esta base quando o novo projeto precisar de:
 - uso opcional de Ansible Vault para segredos reais;
 - documentação pronta para TechDocs;
 - espaço dedicado para runbooks operacionais.
+- validação contínua com GitHub Actions antes de publicar mudanças.
 
 ## O que deve ser customizado em um novo projeto
 
@@ -33,6 +34,7 @@ Use esta base quando o novo projeto precisar de:
 - Diretórios ignorados para logs e chaves SSH.
 - Documentação integrada ao Backstage com `mkdocs.yml` e `catalog-info.yaml`.
 - Orientação para manter segredos fora do Git.
+- Checks de prontidão pública e evidências de validação.
 
 ## Passos recomendados ao derivar um novo repositório
 
@@ -42,4 +44,4 @@ Use esta base quando o novo projeto precisar de:
    realmente usar.
 4. Crie arquivos de Vault não versionados para segredos reais.
 5. Atualize os runbooks para refletir operações recorrentes do ambiente alvo.
-6. Valide `make syntax`, `make test` e o build do TechDocs antes de publicar.
+6. Valide `make validate`, `make security-check` e o build do TechDocs antes de publicar.

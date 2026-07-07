@@ -1,5 +1,8 @@
+---
 site_name: Ansible vSphere Template
-site_description: Template público para novos projetos Ansible com foco em automação de infraestrutura VMware vSphere
+site_description: >
+  Template publico para projetos Ansible em VMware vSphere com inventario
+  multiambiente, CI, Vault opcional e TechDocs
 docs_dir: docs
 nav:
   - Home: index.md
@@ -8,5 +11,6 @@ nav:
   - Roles e Dependências: roles-guide.md
   - Chaves SSH: ssh-key-config.md
   - Runbooks: runbooks-guide.md
+  - Evidencias de Validacao: evidence.md
 plugins:
   - techdocs-core

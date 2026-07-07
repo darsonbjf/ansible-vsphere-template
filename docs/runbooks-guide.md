@@ -13,6 +13,7 @@ Use `runbooks/` para registrar:
 - troubleshooting operacional;
 - checklists de validação pós-execução;
 - rotinas de manutenção.
+- evidências de mudança para auditoria e handoff entre times.
 
 ## Material já existente
 
