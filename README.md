@@ -1,7 +1,7 @@
 # Ansible vSphere Template
 
 [![Validate Ansible Template](https://github.com/darsonbjf/ansible-vsphere-template/actions/workflows/validate.yml/badge.svg)](https://github.com/darsonbjf/ansible-vsphere-template/actions/workflows/validate.yml)
-[![Ansible Version](https://img.shields.io/badge/Ansible-2.17.x-blue.svg)](https://docs.ansible.com/ansible/latest/index.html)
+[![Ansible Version](https://img.shields.io/badge/Ansible-2.21.x-blue.svg)](https://docs.ansible.com/ansible/latest/index.html)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Public%20Template-brightgreen.svg)](https://github.com/darsonbjf/ansible-vsphere-template)
 [![Python Version](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
@@ -100,7 +100,7 @@ valores de exemplo e endereços reservados. Ao derivar um projeto real:
 ### Pré-requisitos
 
 - Python 3.12 para reproduzir o CI localmente
-- Ansible Core 2.17.x
+- Ansible Core 2.21.x
 - Git
 - Make
 
